@@ -1,0 +1,9 @@
+{
+  "name": "raahatbot",
+  "version": "1.0.0",
+  "description": "Lahore Urban Crisis Intelligence System",
+  "scripts": {
+    "dev": "py -m streamlit run app.py",
+    "api": "py -m uvicorn api.index:app --reload"
+  }
+}

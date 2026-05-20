@@ -1,0 +1,144 @@
+/* Command Center Styling for RaahatBot UI */
+
+/* Global body styling */
+body {
+    background-color: #0a0e1a;
+    color: #f3f4f6;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Custom CSS for Streamlit elements */
+.stApp {
+    background-color: #0a0e1a !important;
+}
+
+/* Hide header/footer decorators of Streamlit */
+footer {visibility: hidden;}
+header {visibility: hidden;}
+
+/* Custom premium command cards */
+.metric-card {
+    background: #111827;
+    border: 1px solid #1f2937;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+}
+
+.metric-title {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #9ca3af;
+    margin-bottom: 4px;
+}
+
+.metric-value {
+    font-size: 22px;
+    font-weight: 700;
+    color: #f3f4f6;
+}
+
+/* Severity coloring */
+.severity-critical {
+    color: #ef4444 !important;
+    text-shadow: 0 0 10px rgba(239, 68, 68, 0.3);
+}
+
+.severity-high {
+    color: #f97316 !important;
+    text-shadow: 0 0 10px rgba(249, 115, 22, 0.3);
+}
+
+.severity-medium {
+    color: #eab308 !important;
+    text-shadow: 0 0 10px rgba(234, 179, 8, 0.3);
+}
+
+.severity-low {
+    color: #22c55e !important;
+    text-shadow: 0 0 10px rgba(34, 197, 94, 0.3);
+}
+
+/* Agent status list styling */
+.agent-status-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 12px;
+    background: #161d30;
+    border-radius: 6px;
+    margin-bottom: 8px;
+    border-left: 3px solid #374151;
+}
+
+.agent-status-row.active {
+    border-left: 3px solid #00ff87;
+    box-shadow: 0 0 10px rgba(0, 255, 135, 0.1);
+}
+
+.agent-status-row.complete {
+    border-left: 3px solid #22c55e;
+}
+
+.agent-name {
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.status-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.dot-idle { background-color: #6b7280; }
+.dot-running { 
+    background-color: #f97316; 
+    box-shadow: 0 0 8px #f97316;
+    animation: blink 1s infinite alternate;
+}
+.dot-complete { 
+    background-color: #22c55e; 
+    box-shadow: 0 0 8px #22c55e;
+}
+.dot-failed { 
+    background-color: #ef4444; 
+    box-shadow: 0 0 8px #ef4444;
+}
+
+@keyframes blink {
+    from { opacity: 0.4; }
+    to { opacity: 1; }
+}
+
+/* Trace Logs Styling */
+.trace-log-container {
+    background: #0f172a;
+    border: 1px solid #1e293b;
+    border-radius: 6px;
+    padding: 10px;
+    max-height: 250px;
+    overflow-y: auto;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 11px;
+}
+
+.trace-line {
+    padding: 4px 0;
+    border-bottom: 1px solid #1e293b;
+    color: #38bdf8;
+}
+
+/* SMS Box preview styling */
+.sms-preview-box {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 6px;
+    padding: 12px;
+    margin-bottom: 10px;
+    font-size: 13px;
+    color: #e2e8f0;
+}

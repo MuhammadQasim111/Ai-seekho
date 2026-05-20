@@ -1,0 +1,130 @@
+{
+  "resources": [
+    {
+      "id": "AMB-01",
+      "type": "Ambulance",
+      "zone": "Johar Town Zone",
+      "lat": 31.472,
+      "lng": 74.275,
+      "status": "DEPLOYED",
+      "operator": "Rescue 1122"
+    },
+    {
+      "id": "AMB-02",
+      "type": "Ambulance",
+      "zone": "Gulberg Zone",
+      "lat": 31.512,
+      "lng": 74.349,
+      "status": "DEPLOYED",
+      "operator": "Edhi Foundation"
+    },
+    {
+      "id": "AMB-03",
+      "type": "Ambulance",
+      "zone": "DHA Zone",
+      "lat": 31.468,
+      "lng": 74.421,
+      "status": "AVAILABLE",
+      "operator": "Chhipa"
+    },
+    {
+      "id": "AMB-04",
+      "type": "Ambulance",
+      "zone": "Anarkali & Walled City Zone",
+      "lat": 31.579,
+      "lng": 74.314,
+      "status": "AVAILABLE",
+      "operator": "Mayo Hospital Emergency"
+    },
+    {
+      "id": "AMB-05",
+      "type": "Ambulance",
+      "zone": "Model Town Zone",
+      "lat": 31.482,
+      "lng": 74.325,
+      "status": "AVAILABLE",
+      "operator": "Rescue 1122"
+    },
+    {
+      "id": "FIRE-01",
+      "type": "Fire Engine",
+      "zone": "Johar Town Zone",
+      "lat": 31.465,
+      "lng": 74.27,
+      "status": "DEPLOYED",
+      "operator": "Rescue 1122 Fire Department"
+    },
+    {
+      "id": "FIRE-02",
+      "type": "Fire Engine",
+      "zone": "Gulberg Zone",
+      "lat": 31.508,
+      "lng": 74.342,
+      "status": "AVAILABLE",
+      "operator": "City Fire Service"
+    },
+    {
+      "id": "FIRE-03",
+      "type": "Fire Engine",
+      "zone": "Anarkali & Walled City Zone",
+      "lat": 31.575,
+      "lng": 74.311,
+      "status": "AVAILABLE",
+      "operator": "Bhati Gate Station"
+    },
+    {
+      "id": "FIRE-04",
+      "type": "Fire Engine",
+      "zone": "Shahdara Zone",
+      "lat": 31.624,
+      "lng": 74.296,
+      "status": "AVAILABLE",
+      "operator": "Rescue 1122 Shahdara"
+    },
+    {
+      "id": "POL-01",
+      "type": "Police Patrol",
+      "zone": "Gulberg Zone",
+      "lat": 31.515,
+      "lng": 74.352,
+      "status": "DEPLOYED",
+      "operator": "Punjab Safe Cities Authority"
+    },
+    {
+      "id": "POL-02",
+      "type": "Police Patrol",
+      "zone": "DHA Zone",
+      "lat": 31.472,
+      "lng": 74.426,
+      "status": "AVAILABLE",
+      "operator": "DHA Security"
+    },
+    {
+      "id": "POL-03",
+      "type": "Police Patrol",
+      "zone": "Johar Town Zone",
+      "lat": 31.468,
+      "lng": 74.279,
+      "status": "DEPLOYED",
+      "operator": "Dolphin Force"
+    },
+    {
+      "id": "POL-04",
+      "type": "Police Patrol",
+      "zone": "Mall Road & Garhi Shahu Zone",
+      "lat": 31.558,
+      "lng": 74.341,
+      "status": "AVAILABLE",
+      "operator": "Dolphin Force"
+    },
+    {
+      "id": "POL-05",
+      "type": "Police Patrol",
+      "zone": "Ravi Road & Badami Bagh Zone",
+      "lat": 31.593,
+      "lng": 74.318,
+      "status": "DEPLOYED",
+      "operator": "Traffic Police Lahore"
+    }
+  ]
+}

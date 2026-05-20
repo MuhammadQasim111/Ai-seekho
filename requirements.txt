@@ -1,0 +1,9 @@
+streamlit>=1.30.0
+openai>=1.0.0
+python-dotenv>=1.0.0
+sentence-transformers>=2.2.2
+langgraph>=0.0.10
+numpy
+pandas
+fastapi
+uvicorn

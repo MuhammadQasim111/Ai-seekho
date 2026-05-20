@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "text": "Johar Town mein pani bhar gaya near Emporium Mall, gaariyan phans gayi hain",
+    "expected_type": "flood",
+    "expected_severity": "HIGH",
+    "location": "Johar Town, near Emporium Mall"
+  },
+  {
+    "id": 2,
+    "text": "Fire broke out at Anarkali Bazaar, thick black smoke visible from Liberty Market",
+    "expected_type": "fire",
+    "expected_severity": "CRITICAL",
+    "location": "Anarkali Bazaar"
+  },
+  {
+    "id": 3,
+    "text": "Transformer blast in DHA Phase 5, whole sector bijli gone and flames are spreading near trees",
+    "expected_type": "transformer_explosion",
+    "expected_severity": "HIGH",
+    "location": "DHA Phase 5"
+  },
+  {
+    "id": 4,
+    "text": "Main Boulevard Gulberg complete jam, koi rasta nahi mil raha subah se, absolute traffic collapse",
+    "expected_type": "traffic_collapse",
+    "expected_severity": "MEDIUM",
+    "location": "Main Boulevard Gulberg"
+  },
+  {
+    "id": 5,
+    "text": "Gas leak reported near Cavalry Ground residential area, people are feeling dizzy and smelling gas",
+    "expected_type": "gas_leak",
+    "expected_severity": "CRITICAL",
+    "location": "Cavalry Ground"
+  },
+  {
+    "id": 6,
+    "text": "Model Town underpass flooded due to heavy rain, double decker bus stuck inside with passengers",
+    "expected_type": "flood",
+    "expected_severity": "HIGH",
+    "location": "Model Town Underpass"
+  },
+  {
+    "id": 7,
+    "text": "Heatwave warning: 47 degrees in Shahdara, 3 people collapsed on the street due to extreme heat",
+    "expected_type": "heatwave",
+    "expected_severity": "HIGH",
+    "location": "Shahdara"
+  },
+  {
+    "id": 8,
+    "text": "Bridge crack spotted on Ravi Road near Shahdara bridge, concrete falling down, danger of collapse",
+    "expected_type": "infrastructure_failure",
+    "expected_severity": "CRITICAL",
+    "location": "Ravi Road"
+  },
+  {
+    "id": 9,
+    "text": "Multan Road crash: 3 cars collided near Yateem Khana Chowk, roads blocked, immediate ambulance required",
+    "expected_type": "accident",
+    "expected_severity": "HIGH",
+    "location": "Yateem Khana Chowk, Multan Road"
+  },
+  {
+    "id": 10,
+    "text": "Shalimar Link Road par high voltage taar gir gayi hai, rasta band hai aur current ka khatra hai",
+    "expected_type": "transformer_explosion",
+    "expected_severity": "HIGH",
+    "location": "Shalimar Link Road"
+  },
+  {
+    "id": 11,
+    "text": "Gas cylinder blast in restaurant at MM Alam Road, fire spreading rapidly to adjacent shops",
+    "expected_type": "fire",
+    "expected_severity": "CRITICAL",
+    "location": "MM Alam Road"
+  },
+  {
+    "id": 12,
+    "text": "Wapda Town commercial area sewer blockage: street 4 is completely under water, sewage entering houses",
+    "expected_type": "flood",
+    "expected_severity": "MEDIUM",
+    "location": "Wapda Town"
+  },
+  {
+    "id": 13,
+    "text": "Ferozepur Road Ichhra traffic is totally blocked due to broken down cargo container block",
+    "expected_type": "traffic_collapse",
+    "expected_severity": "MEDIUM",
+    "location": "Ichhra, Ferozepur Road"
+  },
+  {
+    "id": 14,
+    "text": "Samanabad ground water reservoir valve burst, whole block flooded with 2 feet water",
+    "expected_type": "flood",
+    "expected_severity": "HIGH",
+    "location": "Samanabad"
+  },
+  {
+    "id": 15,
+    "text": "Garhi Shahu main market transformer blast, shopkeeper injured, area in total panic",
+    "expected_type": "transformer_explosion",
+    "expected_severity": "HIGH",
+    "location": "Garhi Shahu"
+  },
+  {
+    "id": 16,
+    "text": "Chemical gas leakage in Mughalpura industrial sector, workers evacuating, heavy breathing issues",
+    "expected_type": "gas_leak",
+    "expected_severity": "CRITICAL",
+    "location": "Mughalpura"
+  },
+  {
+    "id": 17,
+    "text": "Under-construction flyover pillar collapsed in Township near Barkat Market, vehicles crushed",
+    "expected_type": "infrastructure_failure",
+    "expected_severity": "CRITICAL",
+    "location": "Township"
+  },
+  {
+    "id": 18,
+    "text": "Severe heat exhaustion: 5 police officers collapsed on duty near Charing Cross, Mall Road",
+    "expected_type": "heatwave",
+    "expected_severity": "HIGH",
+    "location": "Charing Cross, Mall Road"
+  },
+  {
+    "id": 19,
+    "text": "Speeding bus overturned near Badami Bagh bus stand, multiple injuries, public trying to rescue",
+    "expected_type": "accident",
+    "expected_severity": "HIGH",
+    "location": "Badami Bagh"
+  },
+  {
+    "id": 20,
+    "text": "Sabzazar petrol pump kitchen caught fire, threat to underground fuel tanks, immediate evacuation needed",
+    "expected_type": "fire",
+    "expected_severity": "CRITICAL",
+    "location": "Sabzazar"
+  }
+]

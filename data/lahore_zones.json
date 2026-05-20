@@ -1,0 +1,154 @@
+{
+  "zones": [
+    {
+      "name": "Johar Town Zone",
+      "landmarks": ["johar town", "emporium mall", "emporium", "expo center", "lda office"],
+      "lat": 31.4697,
+      "lng": 74.2728,
+      "radius_km": 3.0,
+      "hospitals": ["Doctor's Hospital", "Jinnah Hospital"],
+      "fire_stations": ["Johar Town Rescue 1122 Station"],
+      "risk_factor": 0.6
+    },
+    {
+      "name": "Gulberg Zone",
+      "landmarks": ["gulberg", "liberty market", "liberty", "mm alam road", "mm alam", "gaddafi stadium"],
+      "lat": 31.5110,
+      "lng": 74.3468,
+      "radius_km": 2.5,
+      "hospitals": ["United Christian Hospital (UCH)", "Gulberg Hospital"],
+      "fire_stations": ["Gulberg Rescue 1122 Station"],
+      "risk_factor": 0.5
+    },
+    {
+      "name": "DHA Zone",
+      "landmarks": ["dha", "dha phase 5", "dha phase 3", "dha phase 6", "y block"],
+      "lat": 31.4695,
+      "lng": 74.4239,
+      "radius_km": 4.0,
+      "hospitals": ["National Hospital DHA", "DHA Medical Centre"],
+      "fire_stations": ["DHA Rescue 1122 Station"],
+      "risk_factor": 0.4
+    },
+    {
+      "name": "Anarkali & Walled City Zone",
+      "landmarks": ["anarkali bazaar", "anarkali", "lahore fort", "badshahi mosque", "walled city"],
+      "lat": 31.5768,
+      "lng": 74.3129,
+      "radius_km": 1.5,
+      "hospitals": ["Mayo Hospital", "Lady Willingdon Hospital"],
+      "fire_stations": ["Bhati Gate Fire Station"],
+      "risk_factor": 0.8
+    },
+    {
+      "name": "Cavalry Ground Zone",
+      "landmarks": ["cavalry ground", "cavalry", "khalid masjid"],
+      "lat": 31.5034,
+      "lng": 74.3725,
+      "radius_km": 1.5,
+      "hospitals": ["Cavalry Hospital", "CMH Lahore"],
+      "fire_stations": ["Cavalry Ground Emergency Hub"],
+      "risk_factor": 0.4
+    },
+    {
+      "name": "Model Town Zone",
+      "landmarks": ["model town", "model town park", "model town underpass", "link road"],
+      "lat": 31.4805,
+      "lng": 74.3223,
+      "radius_km": 2.2,
+      "hospitals": ["Model Town Medical Club", "Ittefaq Hospital"],
+      "fire_stations": ["Model Town Rescue 1122 Station"],
+      "risk_factor": 0.5
+    },
+    {
+      "name": "Shahdara Zone",
+      "landmarks": ["shahdara", "shahdara station", "tomb of jahangir"],
+      "lat": 31.6215,
+      "lng": 74.2989,
+      "radius_km": 3.5,
+      "hospitals": ["Shahdara Government Hospital"],
+      "fire_stations": ["Shahdara Fire Station"],
+      "risk_factor": 0.7
+    },
+    {
+      "name": "Ravi Road & Badami Bagh Zone",
+      "landmarks": ["ravi road", "shahdara bridge", "badami bagh", "badami bagh bus stand"],
+      "lat": 31.5912,
+      "lng": 74.3156,
+      "radius_km": 2.5,
+      "hospitals": ["Mayo Hospital (North Annex)"],
+      "fire_stations": ["Badami Bagh Rescue 1122"],
+      "risk_factor": 0.8
+    },
+    {
+      "name": "Multan Road & Samanabad Zone",
+      "landmarks": ["yateem khana chowk", "yateem khana", "multan road", "samanabad"],
+      "lat": 31.5273,
+      "lng": 74.2864,
+      "radius_km": 2.5,
+      "hospitals": ["Social Security Hospital Multan Road"],
+      "fire_stations": ["Samanabad Fire Station"],
+      "risk_factor": 0.7
+    },
+    {
+      "name": "Shalimar Zone",
+      "landmarks": ["shalimar gardens", "shalamar gardens", "shalimar link road", "baghbanpura"],
+      "lat": 31.5828,
+      "lng": 74.3820,
+      "radius_km": 2.5,
+      "hospitals": ["Shalimar Hospital"],
+      "fire_stations": ["Shalimar Rescue 1122 Station"],
+      "risk_factor": 0.6
+    },
+    {
+      "name": "Wapda Town & Valencia Zone",
+      "landmarks": ["wapda town", "valencia", "valancia gates"],
+      "lat": 31.4339,
+      "lng": 74.2541,
+      "radius_km": 3.0,
+      "hospitals": ["Wapda Town Medical Center"],
+      "fire_stations": ["Valencia Rescue 1122 Hub"],
+      "risk_factor": 0.4
+    },
+    {
+      "name": "Mughalpura Zone",
+      "landmarks": ["mughalpura", "mughalpura railway station", "mughalpura crossing"],
+      "lat": 31.5645,
+      "lng": 74.3712,
+      "radius_km": 2.0,
+      "hospitals": ["Railway Hospital Mughalpura"],
+      "fire_stations": ["Mughalpura Rescue Hub"],
+      "risk_factor": 0.6
+    },
+    {
+      "name": "Township & Barkat Market Zone",
+      "landmarks": ["township", "barkat market"],
+      "lat": 31.4554,
+      "lng": 74.3072,
+      "radius_km": 2.0,
+      "hospitals": ["Jinnah Hospital (Township Side)"],
+      "fire_stations": ["Township Fire Station"],
+      "risk_factor": 0.6
+    },
+    {
+      "name": "Mall Road & Garhi Shahu Zone",
+      "landmarks": ["mall road", "governor house", "charing cross", "garhi shahu", "shimla pahari"],
+      "lat": 31.5562,
+      "lng": 74.3396,
+      "radius_km": 2.0,
+      "hospitals": ["Services Hospital", "Ganga Ram Hospital"],
+      "fire_stations": ["Garhi Shahu Rescue 1122"],
+      "risk_factor": 0.5
+    },
+    {
+      "name": "Sabzazar Zone",
+      "landmarks": ["sabzazar", "sabzazar scheme"],
+      "lat": 31.5218,
+      "lng": 74.2698,
+      "radius_km": 2.0,
+      "hospitals": ["Kharak Hospital Sabzazar"],
+      "fire_stations": ["Sabzazar Rescue Station"],
+      "risk_factor": 0.5
+    }
+  ]
+}
